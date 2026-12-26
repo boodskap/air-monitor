@@ -15,8 +15,8 @@ The case is 84 × 107 × 28 mm. It hangs with its cable downward.
 > [!CAUTION]
 > **This is not a safety alarm.** It does **not** detect carbon monoxide (CO), cooking gas or a fire, and a good reading does not mean that the air is safe. Near a gas geyser, a stove, a heater, burning charcoal or a generator, use certified alarms and proper ventilation. The sensor's maker rules out its use as a safety device.
 
-> [!IMPORTANT]
-> This is a proof of concept. The program compiles for the board and is tested on a computer against a pretend sensor, but nothing has been printed, wired or run on real boards yet. Have someone qualified check the design and the wiring before you use it. Companies are welcome to take it further: see [To make this a product](#to-make-this-a-product).
+> [!NOTE]
+> This is an open-source prototype, shared for you to build, learn from and improve. The programs are tested on a computer, and trying them on real boards is the next step. Please review the design for your own needs and use it at your own discretion. If you build one, we'd love to hear how it goes. Companies are welcome to take it further: see [To make this a product](#to-make-this-a-product).
 
 ## Who it is for
 
