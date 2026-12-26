@@ -8,6 +8,10 @@ A small box for the wall of a room that measures the air you breathe: fine dust,
 
 The case is 84 × 107 × 28 mm. It hangs with its cable downward.
 
+![Top and bottom of the circuit board](docs/images/pcb.png)
+
+![The board with the radio boards on it](docs/images/pcb_assembled.png)
+
 > [!CAUTION]
 > **This is not a safety alarm.** It does **not** detect carbon monoxide (CO), cooking gas or a fire, and a good reading does not mean that the air is safe. Near a gas geyser, a stove, a heater, burning charcoal or a generator, use certified alarms and proper ventilation. The sensor's maker rules out its use as a safety device.
 
@@ -175,9 +179,7 @@ Leave the XIAO's D0 to D5 and D8 to D10 free. The radio board uses them. If you 
 
 ## Circuit board
 
-![Top and bottom of the circuit board](docs/images/pcb.png)
-
-![The board with the radio boards on it](docs/images/pcb_assembled.png)
+The pictures of the board are [at the top of this page](#air-monitor).
 
 The board replaces the wiring above. The two radio boards and the air sensor are the same bought ones, and the program does not change. You can still build the monitor with wires instead.
 
