@@ -186,6 +186,8 @@ The board replaces the wiring above. The two radio boards and the air sensor are
 > [!IMPORTANT]
 > This board has been designed and checked on a computer only. Nobody has made or tested one. Have someone qualified review it before you order it.
 
+**Try its shape on paper first.** Print the [paper template](hardware/pcb/fabrication/air_monitor_paper_template.pdf) on A4 at 100 % ("Actual size"), check its rulers, stick it on card, cut it out and lay it in the printed case. It shows the outline, the screw holes and the height, not the circuit.
+
 **What is different from the wiring:** a transistor protects the electronics from a battery that is connected the wrong way round. Check the polarity with a meter all the same. The regulator is the flat form of the same type, MCP1826S-3302E/DB.
 
 | File in [`hardware/pcb`](hardware/pcb) | For |
