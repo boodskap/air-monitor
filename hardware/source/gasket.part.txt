@@ -1,0 +1,18 @@
+partdown 3
+part "Foam seal" {
+  use case = part("case.part")
+  material "Closed-cell foam" (density: 60 kg/m3)
+  color "#6b7480"
+  made by cut
+  // Drawn as pressed between sensor and lid. Bought 3 mm thick
+  // why: it keeps the air that goes in, the air that comes out and the air of the case apart, as the sensor's maker asks
+  let pressed = case.lid_z - case.wall - 1 mm - 21.3 mm
+  sketch plan on xy {
+    all = rect(55 mm, 25.4 mm, corner: 3 mm)
+    way_in = rect(11 mm, 19.4 mm, center: [-20.9 mm, 0.8 mm], corner: 1.5 mm)
+    way_out = circle(d: 21.8 mm, center: [14.9 mm, 0])
+    seal = all - way_in - way_out
+  }
+  seal = extrude(plan, pressed)
+  frame foot = place(seal.bottom, at: [0, 0])
+}

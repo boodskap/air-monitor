@@ -1,0 +1,35 @@
+partdown 3
+part "Lid" {
+  use case = part("case.part")
+  material "PETG"
+  color "#ece9e1"
+  made by print(walls: 4, infill: 30)
+  let room = case.room
+  let under = case.lid_z
+  let width = room + 2.6 mm
+  // Flat cover over the electronics bay. It prints face down
+  sketch plan on xy(under) { outline = rect(82.8 mm, width, center: [0, 40.6 mm + width / 2]) }
+  plate = extrude(plan, 2 mm)
+  far_corners = fillet(edges(plate.back, plate.left + plate.right), 5 mm)
+  soft = chamfer(edges(plate.top, plate.sides + far_corners), 0.6 mm)
+  // Way in for the air, over the sensor's two inlets
+  // why: the bars are thin and the slots wide, because the maker wants at least 56 mm2 open here
+  let inlet = [case.sen_x - 20.9 mm, case.sen_y + 0.8 mm]
+  sketch inlet_plan on plate.top { slots = repeat(rect(10.6 mm, 3.4 mm, corner: 1.2 mm), at: row(from: [inlet[0], inlet[1] - 7.2 mm], to: [inlet[0], inlet[1] + 7.2 mm], count: 4)) }
+  inlet_slots = cut(inlet_plan)
+  // Way out for the air, over the fan's ring. At least 148 mm2 open
+  let outlet = [case.sen_x + 14.9 mm, case.sen_y]
+  sketch outlet_plan on plate.top {
+    round_part = circle(d: 21.6 mm, center: outlet)
+    bars = repeat(rect(30 mm, 1.4 mm), at: [[outlet[0], outlet[1] - 7.2 mm], [outlet[0], outlet[1] - 2.4 mm], [outlet[0], outlet[1] + 2.4 mm], [outlet[0], outlet[1] + 7.2 mm]])
+    open = round_part - bars
+  }
+  outlet_slots = cut(outlet_plan)
+  // The word stands upright when the monitor hangs with its cable downward
+  frame name_at = place(origin: [0, 56 mm, under + 2 mm], z: [0, 0, 1], x: [-1, 0, 0])
+  sketch name_plan on name_at { name = text("AIR", height: 9 mm, font: bold, at: [0, -4.5 mm], align: center) }
+  name = cut(name_plan, depth: 0.6 mm)
+  screws = hole(plate.top, at: case.posts, d: 2.8 mm, countersink_d: 5 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame print_bed = place(plate.top, at: [0, 50 mm])
+}

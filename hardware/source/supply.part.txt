@@ -1,0 +1,16 @@
+partdown 3
+part "Supply parts" {
+  bought
+  designation "Regulator MCP1826S-3302, two 1N5819 diodes, fuse and capacitors on a piece of perforated board"
+  mass 8 g
+  color "#2f7a4f"
+  // rough: outline only. The circuit board takes its place
+  sketch plan on xy { outline = rect(30 mm, 18 mm, corner: 1 mm) }
+  board = extrude(plan, 1.6 mm)
+  sketch parts_plan on board.top {
+    regulator = rect(10 mm, 4.6 mm, center: [-8 mm, 3 mm])
+    capacitor = circle(d: 6.3 mm, center: [6 mm, 3 mm])
+  }
+  parts = extrude(parts_plan, 9 mm)
+  frame foot = place(board.bottom, at: [0, 0])
+}

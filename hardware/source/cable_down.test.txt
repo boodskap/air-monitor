@@ -1,0 +1,77 @@
+{
+ "title": "50 N on the cable",
+ "format": "5.159",
+ "target": 2,
+ "body": "case",
+ "inputs": [
+  "case.room",
+  "case.lid_z"
+ ],
+ "partMaterial": "PETG",
+ "madeFor": {
+  "loads": "source=dl6glnr2166136261;axis=z;parts=3iv3f,1,1 4w1e5,1,1 bpv4o,1,1 i603r,1,1 kqswl,1,1 nk2mj,1,1 pqqrd,1,1 rvjac,1,1 s5nhg,1,1 yud2a,1,1;3iv3f:contact=-41.4,42.8,-39,39 -2,105.2,0.4,38.8 0,26,8,12.6;4w1e5:contact=-41.4,42.8,-41.4,41.4 -2,105.2,40.6,105.2 0,26,26,26;bpv4o:contact=-41.4,42.8,-17.4,32.6 -2,105.2,2.6,36.6 0,26,10.2,20.2;i603r:contact=-41.4,42.8,14.4,36.4 -2,105.2,48.3,69.3 0,26,2.2,20;kqswl:contact=-41.4,42.8,-21,9 -2,105.2,48,66 0,26,4.7,15.3;nk2mj:contact=-41.4,42.8,-41,41.2 -2,105.2,0.4,38.8 0,26,9.6,23.6;pqqrd:contact=-41.4,42.8,-33.1,21.9 -2,105.2,77,102.4 0,26,24.3,26;rvjac:contact=-41.4,42.8,-36.6,-19.4 -2,105.2,1.4,30.4 0,26,16,20.8;s5nhg:contact=-41.4,42.8,24.9,31.9 -2,105.2,69.8,95.8 0,26,5.4,17.4;yud2a:contact=-41.4,42.8,-33.2,22 -2,105.2,76.9,102.5 0,26,3,24.3;case.room @ case.room:mm1:62 @ case.room=62;case.lid_z @ case.lid_z:mm1:26 @ case.lid_z=26;s5nhg:layout=312,0,28.4,82.8,11.4,84.2,107.2,26;#=1vb3ras",
+  "touches": "0=0;1=0;2=0;3=0;4=0;5=1;5:s5nhg=1",
+  "strength": "formed=",
+  "answer": "source=dl6glnr2166136261;axis=z;solid=836419722;strength=459895487;up=[0,0,1];asked=3345008408;seconds=25",
+  "edges": "12daaml=x -9~-1 -11.5~11 median min0:-7.25 max:11,y 15.6~23.6 7.6~31.6 median min0:17.35 max:31.6|wall_screws hole [0,0,-1] from [-7.25,17.35,0] to [-2.75,21.85,4] 0t7z-m3x4-279-qhd0-@0jqb;b1y8o3=x 23~31 13~35.5 median min0:24.75 max:35.5,y 15.6~23.6 7.6~31.6 median min0:17.35 max:31.6|wall_screws hole [0,0,-1] from [24.75,17.35,0] to [29.25,21.85,4] 0t7z-s0yb-279-zc4n-@ep7g;12dbtti=x 28.4~28.4 24.2~34.7 middle max0:27.3 min1:29.5,y 96~96 96~96 near min:96 min:96,z 6.5~6.5 2~19.4 median min2:9.3 min3:4.3|cable_slot concave [0,1,0] from [26.3,96,9.3] to [27.3,105.2,10.3] 0t7z-m3x4-157-n9bo-@ufzl|cable_slot concave [0,1,0] from [29.5,96,9.3] to [30.5,105.2,10.3] 0t7z-s0yb-157-l99u-@9fuq|cable_slot flat [0,0,1] from [27.3,96,9.3] to [29.5,105.2,9.3] 0t7z-lpm3-100-@4fld|end_pads flat [0,0,1] from [32.3,79.7,4.3] to [39.4,96.7,4.3] 0t7z-htq9-36-ch7l-j9b2-@srje"
+ },
+ "partBox": [
+  [-41.4,-2,0],
+  [42.8,105.2,26]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,1,0],
+ "loadDuration": 0,
+ "temperature": "40 °C",
+ "clamps": [
+  {
+   "name": "Wall screw 1",
+   "faces": [
+    "pack_pad flat [0,0,1] from [-11.5,7.6,4] to [11,31.6,4] 0t7z-m3x4-97-ejug-@fp21"
+   ],
+   "between": {
+    "x": ["-9 mm","-1 mm"],
+    "y": ["15.6 mm","23.6 mm"]
+   }
+  },
+  {
+   "name": "Wall screw 2",
+   "faces": [
+    "pack_pad flat [0,0,1] from [13,7.6,4] to [35.5,31.6,4] 0t7z-s0yb-97-3583-@fp21"
+   ],
+   "between": {
+    "x": ["23 mm","31 mm"],
+    "y": ["15.6 mm","23.6 mm"]
+   }
+  },
+  {
+   "name": "End screw 1",
+   "faces": [
+    "end_screws hole [0,0,1] from [-37.8,58,0] to [-33.8,62,2.8] 0t7z-m3x4-220-7uix-@s24e"
+   ]
+  },
+  {
+   "name": "End screw 2",
+   "faces": [
+    "end_screws hole [0,0,1] from [33.8,86.2,0] to [37.8,90.2,2.8] 0t7z-ahhc-220-czd5-@7x6d"
+   ]
+  },
+  {
+   "name": "House wall",
+   "faces": [
+    "end_pad flat [0,0,-1] from [-40.8,-1.4,0] to [42.8,104.6,0] 0t7z-lpm3-97-@rkz7"
+   ],
+   "rests": true
+  }
+ ],
+ "forces": [
+  {
+   "name": "Plug against the block",
+   "faces": [
+    "cable_block flat [0,-1,0] from [24.2,96,2] to [34.7,96,19.4] 0t7z-lpm3-74-@271c"
+   ],
+   "spot": ["28.4 mm","96 mm","6.5 mm"],
+   "force": [0,"50 N",0]
+  }
+ ]
+}
